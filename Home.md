@@ -1,0 +1,1 @@
+Gall is a toy programming language, and meant to be different.
